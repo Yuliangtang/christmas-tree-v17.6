@@ -1,3 +1,18 @@
+# 送给你的圣诞树
+
+[打开圣诞树](https://yuliangtang.github.io/christmas-tree-v17.6/) · [下载单文件 HTML](https://github.com/Yuliangtang/christmas-tree-v17.6/raw/refs/heads/main/docs/index.html)
+
+轻点切换星光与树形，拖动旋转，双指缩放。左上角播放八音盒，点下方的信封读信。在右上角的设置里修改祝福语、称呼或正文，然后点「复制专属祝福链接」。
+
+- 页面公开可访问。专属链接把文字放在 URL 片段里，没有加密，收到链接的人都可以读。选择的照片和音乐只保存在当前浏览器，不随链接分享。
+- 主场景、字体、音乐和信件都内嵌在 HTML 中。手势使用摄像头，在点「手势」后联网加载模型，画面仅在本地处理。张开手掌散开，握拳聚合，捏合抓取已添加的照片。
+- 下载后用浏览器打开 `docs/index.html` 即可。需要修改代码时，进入 `gift` 目录运行 `npm ci` 和 `node build.cjs`，将生成的 `index.html` 复制到 `docs/` 后提交。部署到其他地址时请同步更改 `app.js` 中的 `site`。
+
+在 [Hwescon/christmas-tree-v17.6](https://github.com/Hwescon/christmas-tree-v17.6) 的 v17.6.5-m 基础上改编。上游记录与代码保留在仓库根目录。Three.js 与 Great Vibes 的许可见生成的 HTML。手势库和模型来自 [MediaPipe Tasks Vision](https://www.npmjs.com/package/@mediapipe/tasks-vision/v/0.10.3) 和 [Google Hand Landmarker](https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task)，见 [Apache 2.0](docs/hands/APACHE-2.0.txt)。
+
+
+---
+
 # Grand Luxury Tree v17.6.5 · 飞书文档代码抓取与运行记录
 
 - 仓库：https://github.com/Hwescon/christmas-tree-v17.6
